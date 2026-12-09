@@ -1,0 +1,7 @@
+MongoDB executes the query in only 43 ms, but Python benchmark takes about 11,201 ms to fetch the 10,000 documents
+
+Initial database fetch time
+11,201 ms
+
+After optimization
+7,242 ms
